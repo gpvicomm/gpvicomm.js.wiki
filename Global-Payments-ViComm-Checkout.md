@@ -154,7 +154,7 @@ En caso de error, esta será la respuesta.
 | order_amount                   | sí | La cantidad que se muestra al usuario. Formato: decimal con dos dígitos de fracción.                                                                             |
 | order_vat                      | sí | Importe del impuesto sobre las ventas, incluido en el costo del producto. Formato: decimal con dos dígitos de fracción.                                          |
 | order_reference                | sí | Referencia de pedido de comerciante. Identificarás esta compra utilizando esta referencia.                                                                       |
-| order_installments_type        | no | 0 para permitir cuotas, -1 en caso contrario.
+| order_installments_type        | no | -1 para no permitir cuotas, 2 cuotas con intereses, 3 cuotas sin intereses (MSI). 
 |
 | conf_exclusive_types           | no | Tipos de tarjeta permitidos para esta operación. Opciones: https://developers.gpvicomm.com/api/#metodos-de-pago-tarjetas-marcas-de-tarjetas                  
 |
